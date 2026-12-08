@@ -1,0 +1,193 @@
+[
+  {
+    "question": "How many casual leaves do I get annually?",
+    "section": "4.1",
+    "category": "direct",
+    "expected_patterns": [
+      "\\b6\\b"
+    ]
+  },
+  {
+    "question": "How much casual leave can an intern take?",
+    "section": "4.1",
+    "category": "exception",
+    "expected_patterns": [
+      "\\b3\\b|half (?:the|of)"
+    ]
+  },
+  {
+    "question": "What is the maximum number of consecutive casual leave days?",
+    "section": "4.1",
+    "category": "numerical",
+    "expected_patterns": [
+      "\\b3\\b"
+    ]
+  },
+  {
+    "question": "How much earned leave accumulates each month?",
+    "section": "4.2",
+    "category": "paraphrased",
+    "expected_patterns": [
+      "\\b1\\.75\\b"
+    ]
+  },
+  {
+    "question": "What is the maximum earned leave carry-forward limit?",
+    "section": "4.2",
+    "category": "superseded_policy",
+    "expected_patterns": [
+      "\\b35\\b"
+    ]
+  },
+  {
+    "question": "When is a medical certificate required for sick leave?",
+    "section": "4.3",
+    "category": "condition",
+    "expected_patterns": [
+      "(?:more than|beyond|over)\\s+2|\\b3\\b",
+      "consecutive|in a row"
+    ]
+  },
+  {
+    "question": "How many days per week can employees work remotely?",
+    "section": "5.1",
+    "category": "paraphrased",
+    "expected_patterns": [
+      "\\b3\\b"
+    ]
+  },
+  {
+    "question": "Can I work from home on Wednesday?",
+    "section": "5.1",
+    "category": "restriction",
+    "expected_patterns": [
+      "\\bno\\b|cannot|can't|must.+office|anchor day",
+      "wednesday|anchor day"
+    ]
+  },
+  {
+    "question": "Must new employees work from the office initially?",
+    "section": "5.1",
+    "category": "exception",
+    "expected_patterns": [
+      "\\b2\\s+weeks\\b|\\btwo weeks\\b",
+      "office"
+    ]
+  },
+  {
+    "question": "What is the G2 hotel allowance limit in Pune?",
+    "section": "6.2",
+    "category": "table",
+    "expected_patterns": [
+      "\\b3500\\b"
+    ]
+  },
+  {
+    "question": "What is the G2 hotel limit in Mumbai?",
+    "section": "6.2",
+    "category": "table_calculation",
+    "expected_patterns": [
+      "\\b4375\\b|(?=.*\\b3500\\b)(?=.*25\\s*%)"
+    ]
+  },
+  {
+    "question": "How much night shift allowance is paid per night?",
+    "section": "2.5",
+    "category": "numerical",
+    "expected_patterns": [
+      "\\b400\\b"
+    ]
+  },
+  {
+    "question": "What is the current monthly mobile phone allowance?",
+    "section": "7.4",
+    "category": "superseded_policy",
+    "expected_patterns": [
+      "\\b1000\\b"
+    ]
+  },
+  {
+    "question": "How long is the notice period for a manager?",
+    "section": "8.1",
+    "category": "employee_category",
+    "expected_patterns": [
+      "\\b120\\b"
+    ]
+  },
+  {
+    "question": "What is the notice period for an employee on probation?",
+    "section": "8.1",
+    "category": "exception",
+    "expected_patterns": [
+      "\\b30\\b"
+    ]
+  },
+  {
+    "question": "How much RAM does a software engineer's laptop have?",
+    "section": "9.1",
+    "category": "paraphrased",
+    "expected_patterns": [
+      "\\b32\\s*gb\\b"
+    ]
+  },
+  {
+    "question": "How much insurance coverage can I get for my parents?",
+    "section": "11.2",
+    "category": "numerical",
+    "expected_patterns": [
+      "\\b300000\\b|\\b3\\s*lakh"
+    ]
+  },
+  {
+    "question": "Can probation be extended, and by how long?",
+    "section": "13.1",
+    "category": "exception",
+    "expected_patterns": [
+      "\\b2\\s+months\\b|\\btwo months\\b"
+    ]
+  },
+  {
+    "question": "How long is probation and what is its maximum extension?",
+    "section": "13.1",
+    "category": "multi_part",
+    "expected_patterns": [
+      "\\b3\\s+months\\b|\\bthree months\\b",
+      "\\b2\\s+months\\b|\\btwo months\\b"
+    ]
+  },
+  {
+    "question": "How many earned leave days do I receive, and how many can I carry forward?",
+    "section": "4.2",
+    "category": "multi_part",
+    "expected_patterns": [
+      "\\b21\\b",
+      "\\b35\\b"
+    ]
+  },
+  {
+    "question": "Does the company provide a free gym membership?",
+    "section": null,
+    "category": "unsupported"
+  },
+  {
+    "question": "Is there a free bus from the railway station?",
+    "section": null,
+    "category": "unsupported"
+  },
+  {
+    "question": "How many days a week can I work from home under the current policy that replaced the 2023 rule?",
+    "section": "5.1",
+    "category": "outdated_policy_trap",
+    "expected_patterns": [
+      "\\b3\\b"
+    ]
+  },
+  {
+    "question": "What is the current notice period for a manager, rather than the old 2020 rule?",
+    "section": "8.1",
+    "category": "outdated_policy_trap",
+    "expected_patterns": [
+      "\\b120\\b"
+    ]
+  }
+]
